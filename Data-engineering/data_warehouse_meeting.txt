@@ -1,0 +1,11 @@
+- Add webcam (Openface) instead of the tobi (webcam)
+- Shimmers are less intrusive than the empatica
+- we need to be able to access the hive server to get data and it will be a data hub
+- use a OLAP instead of a OLTP and then powerbi will use this OLAP
+- Interview with cradle (AI phd lecturer)
+- data warehouse: different game genres (first person shooter/ race), players
+- add all the  logging to the game_session_id.
+- add the type of the game_Session (what game?)
+- say the type of webcam
+- heart activity instead of the heart rate (Add ibi, bvp)
+- add a path to the blobstore
