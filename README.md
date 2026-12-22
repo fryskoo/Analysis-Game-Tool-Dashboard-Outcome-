@@ -4,7 +4,7 @@ A game tool dashboard that presents the results of emotion analyses performed wi
 
 ## About the project
 
-This project is part of **Virtual Humans**, a programme of **CRADLE** at **Breda University of Applied Sciences**. Virtual Humans was also used to work on creating virtual emotions.
+This project is part of Virtual Humans, a programme of **CRADLE** at **Breda University of Applied Sciences**. Virtual Humans was also used to work on creating virtual emotions.
 
 ## What's in this repository
 
